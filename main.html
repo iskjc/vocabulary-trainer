@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日单词学习 - 主页</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 每日单词学习</h1>
+            <p class="subtitle">让学习成为一种习惯</p>
+        </header>
+        
+        <main>
+            <div class="stats-card">
+                <div class="stat-item">
+                    <div class="stat-number" id="total-learned">0</div>
+                    <div class="stat-label">已学单词</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="today-learned">0</div>
+                    <div class="stat-label">今日新学</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="streak-days">0</div>
+                    <div class="stat-label">连续天数</div>
+                </div>
+            </div>
+            
+            <div class="menu-options">
+                <button class="menu-btn primary" onclick="goToSetup()">
+                    <span class="icon">🎯</span>
+                    <span class="text">开始背单词</span>
+                    <span class="arrow">→</span>
+                </button>
+                
+                <button class="menu-btn secondary" onclick="goToRecords()">
+                    <span class="icon">📊</span>
+                    <span class="text">已背单词记录</span>
+                    <span class="arrow">→</span>
+                </button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>坚持每一天，进步看得见</p>
+        </footer>
+    </div>
+    
+    <script src="storage.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

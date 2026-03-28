@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>已背单词记录</title>
+    <link rel="stylesheet" href="records.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <button class="back-btn" onclick="goBack()">← 返回</button>
+            <h1>已背单词记录</h1>
+        </header>
+        
+        <main>
+            <div class="stats-overview">
+                <div class="stat-box">
+                    <div class="stat-icon">📚</div>
+                    <div class="stat-info">
+                        <div class="stat-value" id="total-words">0</div>
+                        <div class="stat-label">总学习单词</div>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">✅</div>
+                    <div class="stat-info">
+                        <div class="stat-value" id="mastered-words">0</div>
+                        <div class="stat-label">已掌握</div>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">🔄</div>
+                    <div class="stat-info">
+                        <div class="stat-value" id="learning-words">0</div>
+                        <div class="stat-label">学习中</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="filter-bar">
+                <button class="filter-btn active" onclick="filterWords('all')">全部</button>
+                <button class="filter-btn" onclick="filterWords('mastered')">已掌握</button>
+                <button class="filter-btn" onclick="filterWords('learning')">学习中</button>
+            </div>
+            
+            <div class="words-list" id="words-list">
+                <!-- 单词列表将动态生成 -->
+            </div>
+        </main>
+    </div>
+    
+    <script src="storage.js"></script>
+    <script src="records.js"></script>
+</body>
+</html>

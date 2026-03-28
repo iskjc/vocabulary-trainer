@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日单词学习</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>每日单词学习</h1>
+            <div class="progress">
+                <span id="current-index">1</span> / <span id="total-count">0</span>
+            </div>
+        </header>
+        
+        <main>
+            <div class="word-card">
+                <div class="word-display">
+                    <h2 id="word-text">Loading...</h2>
+                    <p id="word-phonetic" class="phonetic"></p>
+                </div>
+                
+                <div id="answer-section" class="answer-section hidden">
+                    <div class="meaning">
+                        <h3>释义</h3>
+                        <p id="word-meaning"></p>
+                    </div>
+                    <div class="synonyms">
+                        <h3>近义词</h3>
+                        <div id="synonyms-list"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="actions">
+                <button id="btn-know" class="btn btn-know">认识</button>
+                <button id="btn-unknown" class="btn btn-unknown">不认识</button>
+                <button id="btn-next" class="btn btn-next hidden">下一个</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>今日已学习: <span id="learned-count">0</span> 个单词</p>
+        </footer>
+    </div>
+    
+    <script src="words.js"></script>
+    <script src="storage.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

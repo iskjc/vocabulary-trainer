@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学习设置</title>
+    <link rel="stylesheet" href="setup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <button class="back-btn" onclick="goBack()">← 返回</button>
+            <h1>学习设置</h1>
+        </header>
+        
+        <main>
+            <div class="setting-card">
+                <div class="setting-header">
+                    <span class="icon">🆕</span>
+                    <h2>新单词</h2>
+                </div>
+                <p class="setting-desc">今天背诵新单词的数量</p>
+                <div class="number-selector">
+                    <button class="num-btn" onclick="adjustNewWords(-5)">-5</button>
+                    <button class="num-btn" onclick="adjustNewWords(-1)">-1</button>
+                    <div class="number-display">
+                        <span id="new-words-count">10</span>
+                        <span class="unit">个</span>
+                    </div>
+                    <button class="num-btn" onclick="adjustNewWords(1)">+1</button>
+                    <button class="num-btn" onclick="adjustNewWords(5)">+5</button>
+                </div>
+            </div>
+            
+            <div class="setting-card">
+                <div class="setting-header">
+                    <span class="icon">🔄</span>
+                    <h2>复习单词</h2>
+                </div>
+                <p class="setting-desc">今天复习旧单词的数量</p>
+                <div class="number-selector">
+                    <button class="num-btn" onclick="adjustReviewWords(-5)">-5</button>
+                    <button class="num-btn" onclick="adjustReviewWords(-1)">-1</button>
+                    <div class="number-display">
+                        <span id="review-words-count">5</span>
+                        <span class="unit">个</span>
+                    </div>
+                    <button class="num-btn" onclick="adjustReviewWords(1)">+1</button>
+                    <button class="num-btn" onclick="adjustReviewWords(5)">+5</button>
+                </div>
+            </div>
+            
+            <div class="summary-card">
+                <div class="summary-item">
+                    <span class="label">今日学习总量</span>
+                    <span class="value"><span id="total-count">15</span> 个单词</span>
+                </div>
+            </div>
+            
+            <button class="start-btn" onclick="startLearning()">
+                <span>开始学习</span>
+                <span class="arrow">→</span>
+            </button>
+        </main>
+    </div>
+    
+    <script src="storage.js"></script>
+    <script src="setup.js"></script>
+</body>
+</html>
